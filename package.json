@@ -1,0 +1,10 @@
+{
+  "name": "baiyun-open-classical-translation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first classical text translation and human review prototype",
+  "license": "MIT",
+  "scripts": { "start": "node server.mjs", "test": "node --test" },
+  "engines": { "node": ">=20" }
+}

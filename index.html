@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>白云古籍译读工作台</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><div><span class="eyebrow">BAIYUN · OPEN CLASSICAL TRANSLATION</span><h1>让古籍，跨越语言。</h1><p>分段译读 · 术语整理 · 人工审核 · 多语种导出</p></div><span class="badge">本地原型 v0.1</span></header>
+<main>
+<section class="notice"><strong>赠送额度保护：未连接 API</strong><p>本版本不会调用模型、充值或产生 API 费用。可导出提示词，在已获公益支持的 AI 工具中使用，再将译文粘贴回来。API 接入须先确认赠送额度和有效期。</p></section>
+<nav aria-label="项目操作"><button id="sample">载入学习示例</button><label class="file">导入项目 JSON<input type="file" id="import" accept=".json,application/json"></label><button id="backup">备份项目 JSON</button></nav>
+<section class="panel"><h2>01 / 原文与出处</h2><div class="fields"><label>项目名称<input id="title" placeholder="例如：《道德经》多语种译读"></label><label>出处与版本<input id="source" placeholder="书名、章节、公有领域版本或授权来源"></label><label>版权／使用依据<input id="rights" placeholder="公有领域或具体授权说明；现代译文可能另有版权"></label></div><label>古籍原文<textarea id="original" rows="4" placeholder="输入自己有权使用的原文，按标点和换行分段。"></textarea></label><button id="create" class="primary">建立分段项目</button><p class="hint">载入示例、导入或建立项目会替换当前项目；请先导出备份。历史记录为本地简易版本记录。</p></section>
+<section class="panel"><div class="section-head"><h2>02 / 翻译与审核</h2><label>目标语言<select id="language"></select></label></div><label>共享术语笔记<textarea id="glossary" rows="2" placeholder="记录关键字词的读音、含义和译法。"></textarea></label><div class="toolbar"><button id="prompt">导出翻译提示词</button><button id="export">导出当前语言 Markdown</button><label class="check"><input type="checkbox" id="reviewedOnly">仅导出已审核段落</label></div><p id="progress" class="hint">尚未建立项目</p><div id="segments"></div></section>
+<p id="status" role="status" aria-live="polite"></p>
+<footer>BAIYUN TAOISM FOUNDATION · 面向不同文化背景的学习者<br>数据仅保存在当前浏览器的本地存储中，清理浏览器数据会丢失内容；请定期备份。基金会官网未与本原型连接。</footer>
+</main><script type="module" src="/app.mjs"></script></body></html>
